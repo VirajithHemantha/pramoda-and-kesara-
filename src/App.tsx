@@ -30,7 +30,7 @@ const INVITATION = {
 } as const;
 
 const MAX_RSVP_GUESTS = 10;
-const backgroundMusic = "/ssstik.io_1787238853044.mp3";
+const backgroundMusic = "/wedding-song.mp3";
 
 const GoldDivider = ({ light = false }: { light?: boolean }) => (
   <div className="mt-4 flex items-center justify-center gap-3" aria-hidden="true">
