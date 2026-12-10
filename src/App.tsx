@@ -452,21 +452,19 @@ export default function WeddingInvitation() {
                       transition={{ delay: 0.8, duration: 0.9 }}
                       className="mt-8 flex flex-col items-center"
                     >
-                      <span className="label-latin text-xs md:text-sm uppercase tracking-[0.45em] text-[#b98a2f]">
+                      <span className="label-latin pl-[0.45em] text-xs md:text-sm uppercase tracking-[0.45em] text-[#b98a2f]">
                         Sunday
                       </span>
-                      <div className="mt-3 flex items-center gap-3 sm:gap-4">
-                        <div className="h-px w-8 sm:w-12 bg-gradient-to-r from-transparent to-[#b98a2f]" />
-                        <span className="label-latin text-sm md:text-base uppercase tracking-[0.3em] text-[#8c6420]">
+                      <div className="mt-3 grid w-full max-w-[300px] md:max-w-[360px] grid-cols-[1fr_auto_1fr] items-center">
+                        <span className="label-latin border-y border-[#b98a2f]/50 py-2 pr-3 text-right text-[0.78rem] md:text-base uppercase tracking-[0.22em] text-[#8c6420]">
                           January
                         </span>
-                        <span className="countdown-number border-x border-[#b98a2f]/60 px-4 text-5xl md:text-6xl leading-none bg-gradient-to-b from-[#d8b45f] via-[#b98a2f] to-[#8c6420] bg-clip-text text-transparent">
+                        <span className="countdown-number border-x border-[#b98a2f]/60 px-4 md:px-5 text-5xl md:text-6xl leading-none bg-gradient-to-b from-[#d8b45f] via-[#b98a2f] to-[#8c6420] bg-clip-text text-transparent">
                           10
                         </span>
-                        <span className="label-latin text-sm md:text-base uppercase tracking-[0.3em] text-[#8c6420]">
+                        <span className="label-latin border-y border-[#b98a2f]/50 py-2 pl-3 text-left text-[0.78rem] md:text-base uppercase tracking-[0.22em] text-[#8c6420]">
                           2027
                         </span>
-                        <div className="h-px w-8 sm:w-12 bg-gradient-to-l from-transparent to-[#b98a2f]" />
                       </div>
                     </motion.div>
                   </div>
