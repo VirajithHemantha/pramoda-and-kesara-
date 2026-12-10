@@ -619,6 +619,68 @@ export default function WeddingInvitation() {
               </div>
             </section>
 
+            {/* Pre-shoot moment */}
+            <section id="moment" className="relative overflow-hidden bg-[#fcf8ee] py-14 md:py-24 text-center">
+              <motion.div
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.9 }}
+                className="relative z-10 px-6"
+              >
+                <h2
+                  className="whitespace-nowrap leading-[1.4] text-[#6b4a2b] text-[clamp(1.55rem,7vw,3.4rem)]"
+                  style={{ fontFamily: '"Pinyon Script", cursive' }}
+                >
+                  A Moment to Remember
+                </h2>
+                <div className="mt-2 flex items-center justify-center gap-3" aria-hidden="true">
+                  <div className="h-px w-20 md:w-32 bg-gradient-to-r from-transparent to-[#6b4a2b]/70" />
+                  <Heart className="h-4 w-4 text-[#6b4a2b] fill-[#6b4a2b]" />
+                  <div className="h-px w-20 md:w-32 bg-gradient-to-l from-transparent to-[#6b4a2b]/70" />
+                </div>
+                <p className="mt-3 italic text-[1.05rem] md:text-[1.25rem] text-[#6b4a2b]">
+                  One beautiful moment, a lifetime of memories.
+                </p>
+              </motion.div>
+
+              <motion.div
+                initial={{ opacity: 0, scale: 1.03 }}
+                whileInView={{ opacity: 1, scale: 1 }}
+                viewport={{ once: true }}
+                transition={{ duration: 1.2 }}
+                className="relative mx-auto -mt-2 w-full max-w-[1100px]"
+              >
+                <img
+                  src="/preshoot.webp"
+                  alt={`${INVITATION.couple.bride} and ${INVITATION.couple.groom}`}
+                  loading="lazy"
+                  className="block aspect-[5/4] md:aspect-[3/2] w-full object-cover object-[40%_50%]"
+                  style={{
+                    maskImage: "linear-gradient(to bottom, transparent 0%, #000 14%, #000 84%, transparent 100%)",
+                    WebkitMaskImage: "linear-gradient(to bottom, transparent 0%, #000 14%, #000 84%, transparent 100%)",
+                  }}
+                />
+              </motion.div>
+
+              <motion.div
+                initial={{ opacity: 0, y: 20 }}
+                whileInView={{ opacity: 1, y: 0 }}
+                viewport={{ once: true }}
+                transition={{ duration: 0.9, delay: 0.2 }}
+                className="relative z-10 -mt-4 px-6"
+              >
+                <p className="script-name px-2 leading-[1.3] text-[#6b4a2b] text-[clamp(2.6rem,9vw,4rem)]">
+                  {INVITATION.couple.bride} &amp; {INVITATION.couple.groom}
+                </p>
+                <div className="mt-1 flex items-center justify-center gap-3" aria-hidden="true">
+                  <div className="h-px w-20 md:w-32 bg-gradient-to-r from-transparent to-[#6b4a2b]/70" />
+                  <Heart className="h-4 w-4 text-[#6b4a2b] fill-[#6b4a2b]" />
+                  <div className="h-px w-20 md:w-32 bg-gradient-to-l from-transparent to-[#6b4a2b]/70" />
+                </div>
+              </motion.div>
+            </section>
+
             {/* Countdown */}
             <section
               id="countdown"
