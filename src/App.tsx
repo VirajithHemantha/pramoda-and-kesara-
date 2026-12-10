@@ -538,7 +538,7 @@ export default function WeddingInvitation() {
                         ),
 
                         <div key="celebrate" className="label-latin mt-6 text-[0.72rem] md:text-[0.8rem] uppercase tracking-[0.28em] text-[#6b5a40]">
-                          to celebrate their wedding
+                          to celebrate our wedding
                         </div>,
                       ].map((block, i) => (
                         <motion.div
